@@ -91,22 +91,21 @@ Pada game ini akan diimplementasikan fitur-fitur berikut:
 - Unlock resources
 - Achievement
 
-1. **Technical Overview**
+# 1. **Technical Overview**
   1. _ **Target System Requirements** _
 
 **Platform/OS** : Android 4.1 API level 16
 
 **RAM** :100MB
 
-  1. _ **Tools Used** _
+# 1. _ **Tools Used** _
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
 | **Ahmad Reza M.Z** | Unity | **Ver 2018.3.3f1** |
-|
- |
- |
- |
+| **Ahmad Reza M.Z** | Android SDK + OpenJDK | **1.8.0_152** |
+| **Ahmad Reza M.Z** | Android NDK | **Android NDK r16b** |
+| **Service** | Firebase | **8.3.0** |
 
   2. _ **Engines &amp; Middleware** _
 
