@@ -1,6 +1,6 @@
-![Shape1](RackMultipart20211028-4-1l6dj41_html_8d47b9e4400b7763.gif)
 
 # **Technical Design Document**
+Created by : Ahmad Reza M.Z
 
 # **[Incremental Game]**
 
@@ -8,9 +8,9 @@
 
 | **Time** | **Ver** | **Author** | **Changes** |
 | --- | --- | --- | --- |
-| 10-04-2021 | 0.0 | Daniel | Initial Document |
-|
- |
+|  **05 Oktober 2021** | V.0.01 | Reza M.Z | Buat Game |
+| **06 Oktober 2021** | V.0.02 | Reza M.Z | Mengimplementasikan ke Dalam Firebase |
+
  |
  |
  |
@@ -55,11 +55,7 @@
 
 [5. Administrative Data 7](#_Toc84358219)
 
-[4.1 Server 7](#_Toc84358220)
-
-[4.2 Database 8](#_Toc84358221)
-
-[4.3 Other 8](#_Toc84358222)
+[5.1 Other 8](#_Toc84358222)
 
 [6. Other Notes 8](#_Toc84358223)
 
@@ -68,14 +64,14 @@
 
 Incremental Game merupakan sebuah casual game di mana pemainhanya perlu melakukan klik pada layar dan mengumpulkan koin sebanyak-banyaknya dan meningkatkan _resources_ untuk menambah jumlah koin yang didapat pemain dalam satu kali klik.
 
-      1.
+      1.1
 ## Purpose &amp; Objective
 
 
 Incremental Game ditargetkan untuk pemain casual dan dapat dimainkan pada sela-sela waktu aktivitas pemain. Target utama dalam game ini adalah untuk mengumpulkan koin sebanyak-banyaknya.
  Pemain hanya perlu _idle_ atau melakukan tap pada layar dan membuka atau meningkatkan sumber daya dengan koin untuk mendapatkan koin yang lebih banyak saat melakukan tap.
 
-      1.
+      1.2
 ## Project Scope
 
 Pada Game ini akan diimplementasikan fitur-fitur berikut:
@@ -85,29 +81,30 @@ Pada Game ini akan diimplementasikan fitur-fitur berikut:
 - Melakukan _save_ dan _load_ secara lokal dan _cloud_.
 - Merekam _action_ yang dilakukan player.
 
-1.
+2.
 # Technical Overview
 
-  1.
+  2.1
 # Target System Requirements
 
 **Platform/OS** :Android 4.1 API level 16
 **RAM** :512MB
 
-  1.
+  2.2
 ## Tools Used
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
-| **Prog** | Java SDK | **jdk\_v11.0.10 and jre v11.0.10** |
-| **Prog** | Unity | **Ver 2018.3.3f1** |
-
-  1.
+| **Ahmad Reza M.Z** | Unity | **Ver 2018.3.3f1** |
+| **Ahmad Reza M.Z** | Android SDK + OpenJDK | **1.8.0_152** |
+| **Ahmad Reza M.Z** | Android NDK | **Android NDK r16b** |
+| **Service** | Firebase | **8.3.0** |
+  2.3
 ## Engine &amp; Middleware
 
 Game akan dibuat menggunakan Unity2D game engine.
 
-  1.
+  2.4
 ## File Format
 
 |
@@ -115,13 +112,13 @@ Game akan dibuat menggunakan Unity2D game engine.
  |
  |
 | --- | --- | --- |
-| **Assets** | .png | Gambar yang dipakai di game |
-| **Code script** | .cs | Game Script |
+| **Assets** | .png | Gambar yang di gunakan dalam game |
+| **Code Script** | .cs | Script pada game |
 
-  1.
+  2.5
 ## Technical Code
 
-    1.
+    2.5.1
 ### _Technical specification_
 
 |
@@ -131,98 +128,55 @@ Game akan dibuat menggunakan Unity2D game engine.
 | **Platform:** | Android Mobile |
 | **Programming language:** | C# |
 
-1.
+3.
 # Technical Feature
 
-  1.
+  3.1
 ## Save &amp; Load dari Cloud
 
 Hal yang terdapat pada game seperti koin, level sumber daya dapat disimpan dan di_load_ sehingga permainan tidak diulang dari awal.
 
-    1.
+    3.1.1
 ### _Implementation 1 – Firebase_
 
 Mengintegrasikan game dengan _firebase_ yang dimana _firebase_ merupakan tempat penyimpanan _cloud_ yang biasa dipakai untuk aplikasi _android_.
 
-    1.
+    3.1.2
 ### _Selected Implementation_
 
 Mengintegrasikan game dengan _firebase_ serta menambahkan dan mengubah script agar dapat menyimpan informasi mengenai koin dan level sumber daya ke _firebase_. Dengan firebase, kita juga dapat melakukan implementasi untuk _track action_ yang dilakukan pemain dan dapat digunakan secara gratis.
 
-1.
+4.
 # Technical Design
 
-  1.
+  4.1
 ## Class Diagram
 
 _Diagram class yang digunakan dalam game adalah sebagai berikut._
 
-![](RackMultipart20211028-4-1l6dj41_html_f73f1fca25b5d819.png)
+![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FClass%20Diagram.jpg?alt=media&token=62bb87f0-c5f3-46d3-838d-bb44ee9193cc)
 
-  1.
+  4.2
 ## Activity Diagram
 
 _Diagram aktivitas untuk menggambarkan alur permainan Incremental Game adalah sebagai berikut._
 
-![](RackMultipart20211028-4-1l6dj41_html_1f3e72fa70aea294.png)
+![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FActivity%20Diagram.jpg?alt=media&token=a61550b1-ffab-4414-b6b3-3ff296134806)
 
-1.
+5.
 # Administrative Data
 
-  1.
-## Server
-
-| Item | Value | Note |
-| --- | --- | --- |
-| Host IP |
- |
- |
-| Domain Name |
- |
- |
-| Username |
- |
- |
-| Password |
- |
- |
-
-  1.
-## Database
-
-| Item | Value | Note |
-| --- | --- | --- |
-| Host IP |
- |
- |
-| Server Username |
- |
- |
-| Server Password |
- |
- |
-| DB Username |
- |
- |
-| DB Password |
- |
- |
-
-  1.
+  5.1
 ## Other
 
 | Item | Value | Note |
 | --- | --- | --- |
-| Cloud Save | Firebase |
- |
-| Project Number | 661678092193 |
- |
-| API Key | AIzaSyBsTuwEAEdaI\_zJt95b1xF8q-E\_rKQBMwQ |
- |
-| Email | ppprocash@gmail.com |
+| Google FireBase Account | ahmad.reza4816@gmail.com |
+| UserName | rentarou | UserName FireBase |
+| Password | 481690 | Password FireBase |
  |
 
-1.
+6.
 # Other Notes
 
 Hanya email-email orang yang berwenang yang akan diberikan akses untuk menjadi editor pada firebase project. Selain itu, pada firebase dapat dilihat mengenai _action-action_ yang dilakukan player serta berapa lama mereka bermain dan tempat mereka berasal.
