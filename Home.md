@@ -14,45 +14,45 @@ Created by : Ahmad Reza M.Z
 
 # Table of Contents
 
-## [1. Introduction 4](#_Toc84358202)
+## [1. Introduction ](#_Toc84358202)
 
-### [1.1Purpose &amp; Objective 4](#_Toc84358203)
+### [1.1Purpose &amp; Objective ](#_Toc84358203)
 
-### [1.2Project Scope 4](#_Toc84358204)
+### [1.2Project Scope ](#_Toc84358204)
 
-## [2. Technical Overview 5](#_Toc84358205)
+## [2. Technical Overview ](#_Toc84358205)
 
-### [2.1 Target System Requirements 5](#_Toc84358206)
+### [2.1 Target System Requirements ](#_Toc84358206)
 
-### [2.2 Tools Used 5](#_Toc84358207)
+### [2.2 Tools Used ](#_Toc84358207)
 
-### [2.3 Engine &amp; Middleware 5](#_Toc84358208)
+### [2.3 Engine &amp; Middleware ](#_Toc84358208)
 
-### [2.4 File Format 5](#_Toc84358209)
+### [2.4 File Format ](#_Toc84358209)
 
-### [2.5 Technical Code 5](#_Toc84358210)
+### [2.5 Technical Code ](#_Toc84358210)
 
-### [_2.5.1_ _Technical specification_ 5](#_Toc84358211)
+### [_2.5.1_ _Technical specification_ ](#_Toc84358211)
 
-## [3. Technical Feature 6](#_Toc84358212)
+## [3. Technical Feature ](#_Toc84358212)
 
-### [3.1 Save &amp; Load dari Cloud 6](#_Toc84358213)
+### [3.1 Save &amp; Load dari Cloud ](#_Toc84358213)
 
-### [_3.1.1_ _Implementation 1 – Firebase_ 6](#_Toc84358214)
+### [_3.1.1_ _Implementation 1 – Firebase_](#_Toc84358214)
 
-### [_3.1.2_ _Selected Implementation_ 6](#_Toc84358215)
+### [_3.1.2_ _Selected Implementation_](#_Toc84358215)
 
-## [4. Technical Design 6](#_Toc84358216)
+## [4. Technical Design ](#_Toc84358216)
 
-### [4.1 Class Diagram 6](#_Toc84358217)
+### [4.1 Class Diagram ](#_Toc84358217)
 
-### [4.2 Activity Diagram 7](#_Toc84358218)
+### [4.2 Activity Diagram ](#_Toc84358218)
 
-## [5. Administrative Data 7](#_Toc84358219)
+## [5. Administrative Data ](#_Toc84358219)
 
-### [5.1 Other 8](#_Toc84358222)
+### [5.1 Other ](#_Toc84358222)
 
-## [6. Other Notes 8](#_Toc84358223)
+## [6. Other Notes](#_Toc84358223)
 
 # 1. Introduction
 
