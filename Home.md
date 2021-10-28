@@ -1,273 +1,183 @@
+![Shape1](RackMultipart20211028-4-1l6dj41_html_8d47b9e4400b7763.gif)
 
 # **Technical Design Document**
 
-![](RackMultipart20211006-4-1ammyj8_html_16f89748a8082b37.png)
+# **[Incremental Game]**
 
-# **[INCREMENTAL FIREBASE]**
+# Content Version History
 
-Created by : Ahmad Reza M.Z
-
-**Content version history**
-
-| **Time** | **Ver** | **Author** | **Changes/improvement** |
+| **Time** | **Ver** | **Author** | **Changes** |
 | --- | --- | --- | --- |
-| **05 Oktober 2021** | V.0.01 | Reza M.Z | Buat Game |
-| **06 Oktober 2021** | V.0.02 | Reza M.Z | Mengimplementasikan ke Dalam Firebase |
+| 10-04-2021 | 0.0 | Daniel | Initial Document |
 |
  |
  |
  |
  |
 
-# **Table of Content**
+# Table of Contents
 
-[Template Version history](about:blank)[1](about:blank)
+[Content Version History 2](#_Toc84358201)
 
-[Content version history](about:blank)[2](about:blank)
+[1. Introduction 4](#_Toc84358202)
 
-[Table of Content](about:blank)[3](about:blank)
+[1.1Purpose &amp; Objective 4](#_Toc84358203)
 
-[1Introduction](about:blank)[4](about:blank)
+[1.2Project Scope 4](#_Toc84358204)
 
-[2Technical Overview](about:blank)[4](about:blank)
+[2. Technical Overview 5](#_Toc84358205)
 
-[2.1Target System Requirements](about:blank)[4](about:blank)
+[2.1 Target System Requirements 5](#_Toc84358206)
 
-[2.2Tools Used](about:blank)[4](about:blank)
+[2.2 Tools Used 5](#_Toc84358207)
 
-[2.3Engines &amp; Middleware](about:blank)[5](about:blank)
+[2.3 Engine &amp; Middleware 5](#_Toc84358208)
 
-[2.4File Format](about:blank)[5](about:blank)
+[2.4 File Format 5](#_Toc84358209)
 
-[2.5Technical Code](about:blank)[5](about:blank)
+[2.5 Technical Code 5](#_Toc84358210)
 
-[3Technical Feature](about:blank)[5](about:blank)
+[_2.5.1_ _Technical specification_ 5](#_Toc84358211)
 
-[3.1Feature A](about:blank)[5](about:blank)
+[3. Technical Feature 6](#_Toc84358212)
 
-[3.2Feature B](about:blank)[6](about:blank)
+[3.1 Save &amp; Load dari Cloud 6](#_Toc84358213)
 
-[4Technical Design](about:blank)[6](about:blank)
+[_3.1.1_ _Implementation 1 – Firebase_ 6](#_Toc84358214)
 
-[4.1System Architecture](about:blank)[6](about:blank)
+[_3.1.2_ _Selected Implementation_ 6](#_Toc84358215)
 
-[4.2Class Diagram](about:blank)[7](about:blank)
+[4. Technical Design 6](#_Toc84358216)
 
-[4.3Database Diagram](about:blank)[8](about:blank)
+[4.1 Class Diagram 6](#_Toc84358217)
 
-[5Administrative Data](about:blank)[8](about:blank)
+[4.2 Activity Diagram 7](#_Toc84358218)
 
-[5.1Server](about:blank)[8](about:blank)
+[5. Administrative Data 7](#_Toc84358219)
 
-[5.2Database](about:blank)[8](about:blank)
+[4.1 Server 7](#_Toc84358220)
 
-[5.3Other](about:blank)[8](about:blank)
+[4.2 Database 8](#_Toc84358221)
 
-[6Reusable Codes](about:blank)[8](about:blank)
+[4.3 Other 8](#_Toc84358222)
 
-[6.1FB Module](about:blank)[8](about:blank)
+[6. Other Notes 8](#_Toc84358223)
 
-[6.2Blablabla Module](about:blank)[9](about:blank)
+1.
+# Introduction
 
-[7Other Notes](about:blank)[9](about:blank)
+Incremental Game merupakan sebuah casual game di mana pemainhanya perlu melakukan klik pada layar dan mengumpulkan koin sebanyak-banyaknya dan meningkatkan _resources_ untuk menambah jumlah koin yang didapat pemain dalam satu kali klik.
 
-￼
+      1.
+## Purpose &amp; Objective
 
-# 1. **Introduction**
 
-Implementasi firebase merupakan game dimana player mendapatkan coin ketika mengklik objek coin tersebut. Game ini membutuhkan penyimpanan firebase di cloud sehingga dapat menyimpan coin player tersebut secara real time.
+Incremental Game ditargetkan untuk pemain casual dan dapat dimainkan pada sela-sela waktu aktivitas pemain. Target utama dalam game ini adalah untuk mengumpulkan koin sebanyak-banyaknya.
+ Pemain hanya perlu _idle_ atau melakukan tap pada layar dan membuka atau meningkatkan sumber daya dengan koin untuk mendapatkan koin yang lebih banyak saat melakukan tap.
 
-  1. _ **Purpose &amp; Objective** _
+      1.
+## Project Scope
 
-Incremental game ditargetkan untuk pemain casual dan juga ramah terhadap anak-anak sehingga dapat digunakan dalam semua umur. Target utama dalam game ini adalah untuk mendapatkan coin sebanyak mungkin.
+Pada Game ini akan diimplementasikan fitur-fitur berikut:
 
-  1. _ **Project Scope** _
+- Area untuk melakukan tap.
+- _Unlock_ atau _Level Up_ sumber daya.
+- Melakukan _save_ dan _load_ secara lokal dan _cloud_.
+- Merekam _action_ yang dilakukan player.
 
-Pada game ini akan diimplementasikan fitur-fitur berikut:
+1.
+# Technical Overview
 
-- Membuat auto collect system
-- Menampilkan info coin/gold
-- Upgrade level
-- Unlock resources
-- Achievement
+  1.
+# Target System Requirements
 
-# 1. **Technical Overview**
-  1. _ **Target System Requirements** _
+**Platform/OS** :Android 4.1 API level 16
+**RAM** :512MB
 
-**Platform/OS** : Android 4.1 API level 16
-
-**RAM** :100MB
-
-# 1. _ **Tools Used** _
+  1.
+## Tools Used
 
 | **Users** | **Tool** | **Use** |
 | --- | --- | --- |
-| **Ahmad Reza M.Z** | Unity | **Ver 2018.3.3f1** |
-| **Ahmad Reza M.Z** | Android SDK + OpenJDK | **1.8.0_152** |
-| **Ahmad Reza M.Z** | Android NDK | **Android NDK r16b** |
-| **Service** | Firebase | **8.3.0** |
+| **Prog** | Java SDK | **jdk\_v11.0.10 and jre v11.0.10** |
+| **Prog** | Unity | **Ver 2018.3.3f1** |
 
-  2. _ **Engines &amp; Middleware** _
+  1.
+## Engine &amp; Middleware
 
-Game ini dibuat menggunakan Unity2D game engine. Fitur-fitur seperti unlock resources, upgrade level, achievement menggunakan fitur game generator yang berisi script C# dengan pengaturan modifikasi UI
+Game akan dibuat menggunakan Unity2D game engine.
 
-  1. _ **File Format** _
+  1.
+## File Format
 
-| **File** | **Extenssion** | **Descriptisdon** |
+|
+ |
+ |
+ |
 | --- | --- | --- |
-| **Assets** | .png | Gambar yang di gunakan dalam game |
-| **Code Script** | .cs | Script pada game |
+| **Assets** | .png | Gambar yang dipakai di game |
+| **Code script** | .cs | Game Script |
 
-  1. _ **Technical Code** _
-    1. **Technical specification**
+  1.
+## Technical Code
 
-| **Type** | **Description** |
+    1.
+### _Technical specification_
+
+|
+ |
+ |
 | --- | --- |
-| **PLATFORM :** | Android Mobile |
-| **Programming Language :** | C# |
+| **Platform:** | Android Mobile |
+| **Programming language:** | C# |
 
-1. **Technical Feature**
+1.
+# Technical Feature
 
-_ **3.1 Membuat Auto Collect System** _
+  1.
+## Save &amp; Load dari Cloud
 
-_Pada sesi ini membuat auto collect sytem dimana ketika player meng-klik coin maka coin akan otomatis_
+Hal yang terdapat pada game seperti koin, level sumber daya dapat disimpan dan di_load_ sehingga permainan tidak diulang dari awal.
 
-_tercollect dan tersimpan kemudian ditampilkan ke interface._
+    1.
+### _Implementation 1 – Firebase_
 
-_ **3.1.1 Persiapan** _
+Mengintegrasikan game dengan _firebase_ yang dimana _firebase_ merupakan tempat penyimpanan _cloud_ yang biasa dipakai untuk aplikasi _android_.
 
-_Pertama menyiapkan toggle mode lain pada resource UI, kemudian menambahkan script untuk mengubah_
+    1.
+### _Selected Implementation_
 
-_tampilan resource UI._
+Mengintegrasikan game dengan _firebase_ serta menambahkan dan mengubah script agar dapat menyimpan informasi mengenai koin dan level sumber daya ke _firebase_. Dengan firebase, kita juga dapat melakukan implementasi untuk _track action_ yang dilakukan pemain dan dapat digunakan secara gratis.
 
-_ **3.1.2 Menampilkan Info Gold** _
+1.
+# Technical Design
 
-_Membuat game object baru yang nantinya akan menampilkan gold info kemudian memodifikasi_
+  1.
+## Class Diagram
 
-_script pada game manager_
+_Diagram class yang digunakan dalam game adalah sebagai berikut._
 
-_ **3.1.3 Selected Implementation** _
+![](RackMultipart20211028-4-1l6dj41_html_f73f1fca25b5d819.png)
 
-_Implementasi yang digunakan adalah membuat UI terlebih dahulu dan membuat script_
+  1.
+## Activity Diagram
 
-_gamemanager.cs yang berisi tentang modifikasi script untuk menyimpan dan menampilkan fitur_
+_Diagram aktivitas untuk menggambarkan alur permainan Incremental Game adalah sebagai berikut._
 
-_auto collect system._
+![](RackMultipart20211028-4-1l6dj41_html_1f3e72fa70aea294.png)
 
-_Solusi yang dipilih dan alasannya_
+1.
+# Administrative Data
 
-_ **3.2 Incremental Tap** _
-
-_Penjelasan fitur dan problem yang dihadapi, dan solusinya_
-
-_Pada fitur ini memuat tentang cara agar object coin dapat di tap dan coin akan bertambah._
-
-_ **3.2.1 Menambahkan fungsi tap collect** _
-
-_Membuat game object baru yang menampilkan tap text ketika di klik, kemudian menambahkan_
-
-_script bernama TapText.cs lalu dimasukkan ke dalam game object Tap Text._
-
-_ **3.2.2 Selected Implementation** _
-
-_Memasukkan script TapText.cs dalam game object Tap Text dan memodifikasi script_
-
-_GameManager agar dapat meng-generate coin ketika di tap oleh player._
-
-_ **3.3 Upgrade Level** _
-
-_Fitur ketika player dapat upgrade level ketika memperoleh coin yang sudah ditentukan._
-
-_ **3.3.1 Button Resource UI** _
-
-_Memodifikasi kode pada ResourceController untuk menambahkan button dan listener pada UI_
-
-_sehingga dapat di klik._
-
-_ **3.3.2 Menambahkan perbedaan warna upgrade** _
-
-_Menambahkan kode pada script GameManager untuk menambahkan perubahan sprite pada_
-
-_resource. Kemudian memasukkan seluruh script pada array ResourcesSprites._
-
-_ **3.3.3 Selected Implementation** _
-
-_Pada modifikasi script ResourceController dan GameManager kali ini akan mebambahkan button_
-
-_dan listener pada UI sehingga dapat di klik dan juga menambahkan perubahan sprite pada_
-
-_resource._
-
-_ **3.4 Unlock Resources** _
-
-_Fitur ketika player dapat meng-unlock resources yang tersedia menggunakan coin yang_
-
-_diperoleh._
-
-_ **3.4.1 Menambahkan Resource baru** _
-
-_Memodifikasi kode pada ResourceController untuk menambahkan system unlock ketika resource_
-
-_UI di klik pada waktu resource belum di unlock._
-
-_ **3.4.2 Memodifikasi Script GameManager.cs** _
-
-_Menambahkan kode pada script GameManager untuk memunculkan hanya satu buah resource_
-
-_yang dapat di unlock selanjutnya saja, bukan menampilkan semuanya._
-
-_ **3.4.3 Selected Implementation** _
-
-_Pada modifikasi script ResourceController dan GameManager kali ini akan mebambahkan_
-
-_system unlock ketika resource UI di klik pada waktu resource belum di unlock dan meunculkan_
-
-_haya satu buah resource yang dapat di unlock._
-
-_ **3.5 Achievement** _
-
-_Fitur ketika player dapat melihat pop up achievement ketika meng-unlock achievement_
-
-_ **3.5.1 Mempersiapkan UI Achievement** _
-
-_Membuat game object baru dengan mengatur Rect-Transform agar peletakan pop up sesuai_
-
-_dengan yang diinginkan._
-
-_ **3.5.2 Membuat Script AchievementController.cs** _
-
-_Membuat script ini dibuat sebagai singleton, agar memudahkan pemanggilan event achievement yang_
-
-_terlalu beragam. Script ini juga sekaligus memunculkan pop up achievement ketika achievement berhasil_
-
-_dicapai. Kemudian memasukkan script ini pada game object Achievement Controller._
-
-_ **3.5.3 Selected Implementation** _
-
-_Solusi yang digunakan adalah membuat UI Achievement dengan menggunakan Rect-Transform_
-
-_bottom-center dengan POS Y = 25 dan paragraph middle. Kemudian memasukkan script_
-
-_AchievementController.cs ke game object Achievement Controller._
-
-1. **Technical Design**
-  1. _ **Class Diagram** _
-
-![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FClass%20Diagram.jpg?alt=media&token=62bb87f0-c5f3-46d3-838d-bb44ee9193cc)
-
-  1. _ **Activity Diagram** _
-
-![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FActivity%20Diagram.jpg?alt=media&token=a61550b1-ffab-4414-b6b3-3ff296134806)
-
-1. **Administrative Data**
-  1. _ **Server** _
+  1.
+## Server
 
 | Item | Value | Note |
 | --- | --- | --- |
 | Host IP |
  |
  |
-| Domain name |
+| Domain Name |
  |
  |
 | Username |
@@ -277,67 +187,42 @@ _AchievementController.cs ke game object Achievement Controller._
  |
  |
 
-  2. _ **Database** _
+  1.
+## Database
 
 | Item | Value | Note |
 | --- | --- | --- |
 | Host IP |
  |
  |
-| Domain name |
+| Server Username |
  |
  |
-| Server username |
+| Server Password |
  |
  |
-| Sserver password |
+| DB Username |
  |
  |
-| DB username |
- |
- |
-| DB password |
+| DB Password |
  |
  |
 
-  3. _ **Other** _
+  1.
+## Other
 
 | Item | Value | Note |
 | --- | --- | --- |
-| Google store account |
+| Cloud Save | Firebase |
  |
+| Project Number | 661678092193 |
  |
-| Apple developer id |
+| API Key | AIzaSyBsTuwEAEdaI\_zJt95b1xF8q-E\_rKQBMwQ |
  |
- |
-| Username |
- |
- |
-| Password |
- |
+| Email | ppprocash@gmail.com |
  |
 
-1. **Reusable Codes**
+1.
+# Other Notes
 
-**GameManager.cs:** digunakan untuk mengatur UI, generate auto collect system, generate incremental tap, generate upgrade level, unlock resources
-
-**ResourceController.cs:** digunakan untuk generate resource button, incremental tap, upgrade level, unlock resources dan menampilkan achievement pop up.
-
-**TapText.cs:** digunakan untuk menampilkan text ketika sprite coin diklik
-
-**AchievementController.cs:** digunakan untuk mengontrol achievement dan menampilkan pop up achievement
-
-  1. _ **Modul Incremental Game** _
-    1. **Description**
-
-Modul ini berisi tentang tutorial bagaimana cara membuat incremental game. Berisi tentang step by step pembuatan incremental game.
-
-Modul ini terdapat script GameManager.cs, ResourceController.cs, TapText.cs, dan AchievementController.cs
-
-    1. **How to Use**
-
-Cara menggunakan modul ini yaitu mengikuti tutorial step-step yang tedapat di dalam modul.
-
-1. **Other Notes**
-
-Untuk Incremental Game versi 0.02 sudah dimasukkan ke dalam firebase sehingga data player dapat disimpan secara real time.
+Hanya email-email orang yang berwenang yang akan diberikan akses untuk menjadi editor pada firebase project. Selain itu, pada firebase dapat dilihat mengenai _action-action_ yang dilakukan player serta berapa lama mereka bermain dan tempat mereka berasal.
