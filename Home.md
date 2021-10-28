@@ -11,9 +11,6 @@ Created by : Ahmad Reza M.Z
 |  **05 Oktober 2021** | V.0.01 | Reza M.Z | Buat Game |
 | **06 Oktober 2021** | V.0.02 | Reza M.Z | Mengimplementasikan ke Dalam Firebase |
 
- |
- |
- |
 
 # Table of Contents
 
