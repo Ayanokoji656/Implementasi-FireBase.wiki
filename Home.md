@@ -19,7 +19,7 @@ Created by : Ahmad Reza M.Z
  |
  |
 
-**Table of Content**
+# **Table of Content**
 
 [Template Version history](about:blank)[1](about:blank)
 
@@ -73,7 +73,7 @@ Created by : Ahmad Reza M.Z
 
 ￼
 
-1. **Introduction**
+# 1. **Introduction**
 
 Implementasi firebase merupakan game dimana player mendapatkan coin ketika mengklik objek coin tersebut. Game ini membutuhkan penyimpanan firebase di cloud sehingga dapat menyimpan coin player tersebut secara real time.
 
