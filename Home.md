@@ -98,30 +98,18 @@ Pada Game ini akan diimplementasikan fitur-fitur berikut:
 
 Game akan dibuat menggunakan Unity2D game engine.
 
-  
-## 2.4 File Format
+## 2.4 File Format 
+*File Type|Extension|Description*
+:-----:|:-----:|:-----:
+Assets|.png|Gambar yang di gunakan dalam game 
+Code Script|.cs|Script pada game 
 
-|
- |
- |
- |
-| --- | --- | --- |
-| **Assets** | .png | Gambar yang di gunakan dalam game |
-| **Code Script** | .cs | Script pada game |
-
-
-## 2.5 Technical Code
-
-    
-### 2.5.1 _Technical specification_
-
-|
- |
- |
-| --- | --- |
-| **Platform:** | Android Mobile |
-| **Programming language:** | C# |
-
+## *2.5 Technical Code*
+### *2.5.1 Technical Specification*
+*Type|Description*
+:-----:|:-----:
+Platform|Android Mobile
+Programming Languange|C#
 
 # 3.Technical Feature
 
