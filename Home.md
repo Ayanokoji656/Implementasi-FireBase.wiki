@@ -165,12 +165,12 @@ _Diagram aktivitas untuk menggambarkan alur permainan Incremental Game adalah se
 
 | Item | Value | Note |
 | --- | --- | --- |
-| Google FireBase Account | ahmad.reza4816@gmail.com |
+| Google FireBase Account | ahmad.reza4816@gmail.com | Akun Gmail |
 | UserName | rentarou | UserName FireBase |
 | Password | 481690 | Password FireBase |
- |
+
 
 
 # 6. Other Notes
 
-Hanya email-email orang yang berwenang yang akan diberikan akses untuk menjadi editor pada firebase project. Selain itu, pada firebase dapat dilihat mengenai _action-action_ yang dilakukan player serta berapa lama mereka bermain dan tempat mereka berasal.
+Hanya email-email orang yang berwenang yang akan diberikan akses untuk menjadi editor pada firebase project. Selain itu, pada firebase dapat dilihat mengenai action-action yang dilakukan player serta berapa lama mereka bermain dan tempat mereka berasal.
