@@ -1,9 +1,3 @@
-### PDF Version
-<a href='https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FFile%20PDF%2FTechnical%20Design%20Document.pdf?alt=media&token=6d045c0f-8bc7-4b09-8294-3f195c71ce07'> Link Untuk mengakses PDF </a>
-
-
-
-
 
 # **Technical Design Document**
 
