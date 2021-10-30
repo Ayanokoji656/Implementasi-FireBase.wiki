@@ -143,7 +143,7 @@ _Diagram class yang digunakan dalam game adalah sebagai berikut._
 
 _Diagram aktivitas untuk menggambarkan alur permainan Incremental Game adalah sebagai berikut._
 
-![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FActivity%20Diagram.jpg?alt=media&token=a61550b1-ffab-4414-b6b3-3ff296134806)
+![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FActivityDiagram2.png?alt=media&token=b78e00aa-ce62-45f5-a5e7-f0fd2d856e6e)
 
 
 # 5.Administrative Data
