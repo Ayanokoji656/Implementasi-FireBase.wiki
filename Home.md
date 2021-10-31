@@ -136,7 +136,7 @@ Mengintegrasikan game dengan _firebase_ serta menambahkan dan mengubah script ag
 
 _Diagram class yang digunakan dalam game adalah sebagai berikut._
 
-![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FClass%20Diagram.jpg?alt=media&token=62bb87f0-c5f3-46d3-838d-bb44ee9193cc)
+![](https://firebasestorage.googleapis.com/v0/b/dilo---incremental-game-51bff.appspot.com/o/Gambar%20TDD%2FClassDiagram2.png?alt=media&token=49316acc-4974-4ac5-ab33-5c75cb0d27d6)
 
  
 ## 4.2 Activity Diagram
